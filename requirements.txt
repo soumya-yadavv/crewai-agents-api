@@ -1,0 +1,11 @@
+crewai[google-genai]==1.15.35
+crewai-tools==1.15.35
+fastapi
+uvicorn[standard]
+Flask>=3.1,<4
+python-dotenv>=1.1,<2
+pandas>=2.2,<4
+pypdf>=5.0,<7
+requests>=2.32,<3
+beautifulsoup4>=4.13,<5
+ddgs>=9.0,<10
